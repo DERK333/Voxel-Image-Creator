@@ -1,0 +1,6 @@
+{
+  "name": "Image to Voxel Generator",
+  "description": "Create voxel art scenes inspired by any image that is uploaded.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
